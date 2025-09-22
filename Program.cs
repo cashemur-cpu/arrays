@@ -8,33 +8,36 @@ namespace arrays
         {
               Random rnd = new Random();
             #region task1_2
-            //Console.WriteLine("Enter a random value's boundary");
-            //if (int.TryParse(Console.ReadLine(), out int boundary))
-            //{
-            //    int sum=0;
-            //    int[] array = new int[10];
-            //    for (int i = 0; i < 10; i++) { 
-            //        array[i] = rnd.Next(-boundary, boundary);
-            //        sum += array[i];
-            //        if (i % 2 == 0) {
-            //            Console.WriteLine(array[i]); // output elements with double indexes
-            //        }
-            //        if (sum > 0)
-            //        {
-            //            Console.WriteLine("Sum array's elements is positive");
-            //        }
-            //        else if (sum == 0)
-            //        {
-            //            Console.WriteLine("Sum array's elements is Zero");
+            Console.WriteLine("Enter a random value's boundary");
+            if (int.TryParse(Console.ReadLine(), out int boundary))
+            {
+                int sum = 0;
+                int[] array = new int[10];
+                for (int i = 0; i < 10; i++)
+                {
+                    array[i] = rnd.Next(-boundary, boundary);
+                    sum += array[i];
+                    if (i % 2 == 0)
+                    {
+                        Console.WriteLine(array[i]); // output elements with double indexes
+                    }
+                    if (sum > 0)
+                    {
+                        Console.WriteLine("Sum array's elements is positive");
+                    }
+                    else if (sum == 0)
+                    {
+                        Console.WriteLine("Sum array's elements is Zero");
 
-            //        }
-            //        else {
-            //            Console.WriteLine("Sum array's elements is negative");
+                    }
+                    else
+                    {
+                        Console.WriteLine("Sum array's elements is negative");
 
-            //        }
-            //    }
+                    }
+                }
 
-            //}
+            }
             #endregion
 
             #region task3
